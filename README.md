@@ -12,6 +12,9 @@ A working, browser-only MVP of SDLC Corp's Shiftora: scheduling, open-shift bidd
 [![Backend](https://img.shields.io/badge/backend-none%20(localStorage)-6E7781)](#architecture)
 [![Status](https://img.shields.io/badge/status-MVP%20%2F%20demo-FF7A1A)](#mvp-vs-the-shiftora-product)
 [![i18n](https://img.shields.io/badge/i18n-EN%20%7C%20ES-8250DF)](#feature-tour)
+[![Product](https://img.shields.io/badge/Product-Shiftora%20by%20SDLC%20Corp-FF7A1A)](https://sdlccorp.com/products/shiftora/)
+
+**[Shiftora product page](https://sdlccorp.com/products/shiftora/)** · **[Book a demo](https://sdlccorp.com/contact-us/)** · **[SDLC Corp](https://sdlccorp.com/)** · **[Other SDLC Corp products](https://sdlccorp.com/products/)**
 
 ![Shiftora dashboard](docs/screenshots/01-dashboard.png)
 
@@ -30,6 +33,7 @@ A working, browser-only MVP of SDLC Corp's Shiftora: scheduling, open-shift bidd
 - [Testing](#testing)
 - [Known limitations](#known-limitations)
 - [Roadmap to production](#roadmap-to-production)
+- [Links & resources](#links--resources)
 - [Repository topics](#repository-topics)
 
 ---
@@ -343,6 +347,28 @@ The suite covers access control, entity filtering, every dashboard widget, shift
 
 ---
 
+## Links & resources
+
+**Shiftora**
+- [Shiftora: enterprise workforce management software](https://sdlccorp.com/products/shiftora/): the full product (scheduling, time & attendance, labor-rule compliance, payroll prep)
+- [Book a Shiftora demo or request an estimate](https://sdlccorp.com/contact-us/)
+
+**SDLC Corp**
+- [SDLC Corp: AI, ERP & custom software development company](https://sdlccorp.com/)
+- [Software products for automation & integration](https://sdlccorp.com/products/)
+- [Custom software development services](https://sdlccorp.com/services/software-development/)
+- [All services](https://sdlccorp.com/services/)
+- [Case studies](https://sdlccorp.com/case-studies/)
+- [About SDLC Corp](https://sdlccorp.com/about-us/)
+
+**Standards referenced in this MVP**
+- [Fair Labor Standards Act: overtime (U.S. DOL)](https://www.dol.gov/agencies/whd/overtime)
+- [FLSA §7(k) for fire protection & law enforcement (U.S. DOL fact sheet #8)](https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters)
+- [Family and Medical Leave Act (U.S. DOL)](https://www.dol.gov/agencies/whd/fmla)
+- [WCAG 2.2 (W3C)](https://www.w3.org/TR/WCAG22/)
+
+---
+
 ## Repository topics
 
 Suggested GitHub topics, up to GitHub's limit of 20:
@@ -357,4 +383,4 @@ gh repo edit --add-topic workforce-management,shift-scheduling,employee-scheduli
 
 ---
 
-<sub>Shiftora is a product of SDLC Corp. This repository is a demonstration MVP. All organisations, people and figures in the demo data are fictional. Do not use it with real personal data.</sub>
+<sub>[Shiftora](https://sdlccorp.com/products/shiftora/) is a product of [SDLC Corp](https://sdlccorp.com/). This repository is a demonstration MVP. All organisations, people and figures in the demo data are fictional. Do not use it with real personal data.</sub>

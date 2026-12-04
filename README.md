@@ -361,12 +361,6 @@ The suite covers access control, entity filtering, every dashboard widget, shift
 - [Case studies](https://sdlccorp.com/case-studies/)
 - [About SDLC Corp](https://sdlccorp.com/about-us/)
 
-**Standards referenced in this MVP**
-- [Fair Labor Standards Act: overtime (U.S. DOL)](https://www.dol.gov/agencies/whd/overtime)
-- [FLSA §7(k) for fire protection & law enforcement (U.S. DOL fact sheet #8)](https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters)
-- [Family and Medical Leave Act (U.S. DOL)](https://www.dol.gov/agencies/whd/fmla)
-- [WCAG 2.2 (W3C)](https://www.w3.org/TR/WCAG22/)
-
 ---
 
 ## Repository topics
